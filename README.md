@@ -1,6 +1,9 @@
 # Vedant Mishra
-I’m an intern and a student focused on data analytics and applied machine learning. My portfolio includes Python and SQL projects for interactive dashboards, predictive modeling, and natural-language data analysis.
+
+I’m an Analytics Engineer. I build dashboards and data tools with SQL and Python. My projects include predictive modeling and tools for querying datasets in plain English.
+
 ## Selected projects
+
 | Project | What I built | Try it |
 | --- | --- | --- |
 | [AI Data Analyst Agent](https://github.com/vedantmishra12/analyst-agent) | A local app that lets you ask questions about CSV, Excel, and Parquet files in plain English. It uses Llama 3 through Ollama, DuckDB for SQL, and Polars for data processing. | [Run with Docker](https://github.com/vedantmishra12/analyst-agent#run-locally) |
