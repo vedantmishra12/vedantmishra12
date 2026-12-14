@@ -1,6 +1,6 @@
 # Vedant Mishra
 
-I’m an Analytics Engineer. I build dashboards and data tools with SQL and Python. My projects include predictive modeling and tools for querying datasets in plain English.
+I’m an Analytics Engineer focused on data modeling, transformation, and quality. I use SQL and Python to make data easier to validate, understand, and use.
 
 ## Selected projects
 
